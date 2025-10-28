@@ -1,0 +1,25 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "88511306035dbfe75df7776585d2c17f"
+name = "Demo-app-mauli"
+application_url = "https://reducing-news-levitra-thanks.trycloudflare.com/"
+embedded = true
+
+[webhooks]
+api_version = "2025-07"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_products,write_products"
+optional_scopes = [ ]
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [
+  "https://reducing-news-levitra-thanks.trycloudflare.com/authenticate"
+]
+
+
+
+
+
