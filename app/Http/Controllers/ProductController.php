@@ -54,7 +54,7 @@ class ProductController extends Controller
                 }
             }
         }';
-        
+        //test
         $variables = [
             'metafields' => [
                 [
